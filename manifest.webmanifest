@@ -1,1 +1,22 @@
-{"name": "Las Vegas Casino Lite", "short_name": "Casino Lite", "start_url": "./index.html", "display": "standalone", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "name": "Las Vegas Casino Lite",
+  "short_name": "Casino Lite",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./index.html",
+  "scope": "./",
+  "theme_color": "#201017",
+  "background_color": "#201017"
+}
