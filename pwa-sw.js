@@ -1,6 +1,6 @@
 /* CK My Apps PWA — static files only, scoped to this app. */
 const PREFIX = "ckmyapps-pwa-las-vegas-casino-web-demo-";
-const CACHE = PREFIX + "fe7b064ddd-1";
+const CACHE = PREFIX + "fe7b064ddd-2";
 const BASE = self.registration.scope;
 const INDEX = new URL('index.html', BASE).href;
 const REQUIRED = [
